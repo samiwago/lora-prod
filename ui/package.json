@@ -36,7 +36,7 @@
     "react-ace": "^13.0.0",
     "react-chartjs-2": "^5.3.1",
     "react-dom": "^18.3.1",
-    "react-json-tree": "^0.19.0",
+    "react-json-tree": "^0.20.0",
     "react-leaflet": "^4.2.1",
     "react-markdown": "^9.1.0",
     "react-router-dom": "^6.30.3",
